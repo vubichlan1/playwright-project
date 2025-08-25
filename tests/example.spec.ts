@@ -33,7 +33,7 @@ test.describe('Text Box Form Tests', () => {
     await tb.clickSubmit();
     await tb.verifyOutput(name, email, currentAddress, permanentAddress);
 });
-  test.only('Submit invalid email', async () => {
+  test('Submit invalid email', async () => {
     const name = 'Lan';
     const email = 'invalid-email';
     const currentAddress = '123 Main St, City, Country';
