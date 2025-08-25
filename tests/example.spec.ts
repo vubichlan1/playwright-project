@@ -58,7 +58,7 @@ test.describe("upload download file",()=> {
   //test data
   const downloadfile='C:\\Users\\lan_vu\\Downloads\\sampleFile.jpeg';
   //test cases
-  test.skip('check file downloaded',async({page})=>{
+  test('check file downloaded',async({page})=>{
     await ud.downloadfile();
     // Verify the file is downloaded 
     expect(fs.existsSync(downloadfile)).toBeTruthy();
